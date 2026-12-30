@@ -1,0 +1,10 @@
+{
+  "endpoint": "https://monitor.example.org:6443",
+  "units": [
+    {"name":"ssh.service"},
+    {"name":"nginx.service"},
+    {"name":"example.service","user":true,"restart":true}
+  ],
+  "checks": ["https://service.example.org/health"],
+  "projects": [{"id":"example","name":"Пример","unit":"example.service","repo":"owner/project"}]
+}
